@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Kaden Hunter, an Interactive Computing student at Ulster University seeking a 12-month industrial placement for 2027/2028.">
   <title>Kaden Hunter | Portfolio</title>
+  <meta property="og:title" content="Kaden Hunter | Portfolio">
+  <meta property="og:description" content="Interactive Computing projects in software, databases, UX/UI, and digital design.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
 
   <!-- Favicons (put these files in the same folder as index.html) -->
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
@@ -21,6 +26,8 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header>
     <nav aria-label="Main navigation">
       <a class="logo" href="#home" aria-label="Kaden Hunter, back to top">
@@ -36,7 +43,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section id="home" class="hero">
       <h1>Kaden<br>Hunter</h1>
 
@@ -48,8 +55,7 @@
       <div class="hero-actions">
         <a class="button" href="#projects">View my work</a>
 
-        <!-- TODO: replace "#" with your CV path, e.g. files/KadenHunter_CV.pdf -->
-        <a class="button button-secondary" href="#" download>Download my CV</a>
+        <a class="button button-secondary" href="files/Kaden%20Hunter-CV.pdf" download>Download my CV</a>
       </div>
     </section>
 
@@ -80,22 +86,35 @@
           <p class="project-number">01</p>
           <h3>Database Project</h3>
           <p>
-            Designed and implemented a relational database for a business scenario,
-            from initial planning through to a working SQL solution. This included
-            producing an ER diagram and a third-normal-form relational schema, then
-            creating, populating, and testing the database using SQL. My video
-            walkthrough demonstrates the table relationships, keys, constraints, and
-            SQL queries used to support key business processes. This project
-            strengthened my skills in database design, SQL development, and data
-            handling, and achieved an overall mark of 95%.
+            I designed and built a relational database for a business scenario,
+            taking it from an ER diagram and a third-normal-form schema to a
+            populated, tested SQL solution. I used MySQL Workbench to define the
+            tables, keys, and constraints, then ran queries for the scenario’s
+            business processes. The individual project earned 95%.
           </p>
+          <p class="project-tools"><strong>Tools:</strong> SQL, MySQL Workbench</p>
         </div>
 
         <div class="project-content">
-          <video controls preload="metadata">
+          <video
+            controls
+            preload="none"
+            poster="images/database-project-preview.jpg"
+            aria-label="Database project walkthrough showing SQL work in MySQL Workbench"
+          >
             <source src="media/databaseProject.mp4" type="video/mp4">
             Your browser does not support this video.
           </video>
+          <details class="transcript">
+            <summary>Read a text summary of the walkthrough</summary>
+            <p>
+              This walkthrough covers a relational database built for a business
+              scenario. It shows the ER diagram and third-normal-form schema, then
+              demonstrates creating and populating the tables in MySQL Workbench.
+              It also explains the keys, constraints, relationships, and SQL
+              queries used to test business processes. The project received 95%.
+            </p>
+          </details>
         </div>
       </article>
 
@@ -104,82 +123,76 @@
           <p class="project-number">02</p>
           <h3>Still &amp; Moving Images</h3>
           <p>
-            Developed a promotional design campaign for a Bentley Continental GT3
-            racing team, centred on the United Nations Sustainable Development Goal
-            14: Life Below Water. The project included an A0 event poster, a custom
-            car livery, a 360-degree vehicle rotation, and a storyboard-led
-            45-second advertisement set at Spa-Francorchamps.
+            I created a promotional campaign for a Bentley Continental GT3 racing
+            team around UN Sustainable Development Goal 14: Life Below Water. My
+            deliverables included an A0 event poster, a custom car livery, a
+            360-degree vehicle rotation, and a storyboard-led 45-second advert
+            set at Spa-Francorchamps.
           </p>
 
           <p>
-            Used Adobe Illustrator and Photoshop to create the poster and livery,
-            before using Adobe Premiere Pro and Adobe Audition to edit the
-            advertisement and produce its sound design. To create footage for the
-            final video, I drove the Spa-Francorchamps circuit in a racing simulator
-            and captured clips for use in the advert. The final livery was produced
-            as a layered Photoshop PSD file, which is too large to host here, but is
-            showcased in the car-rotation video.
+            I designed the poster and livery in Adobe Illustrator and Photoshop,
+            then edited the advert and its sound in Premiere Pro and Audition. I
+            captured the racing footage in a simulator, using Spa-Francorchamps as
+            the setting. The layered livery file is too large to host here, so the
+            car-rotation video provides a preview of the finished design.
+          </p>
+          <p class="project-tools">
+            <strong>Tools:</strong> Adobe Illustrator, Photoshop, Premiere Pro,
+            Audition, and a racing simulator
           </p>
         </div>
 
         <div class="project-links">
-          <a href="files/mindmap.pdf" target="_blank" rel="noopener noreferrer">
-            View mind map <span>↗</span>
-          </a>
-
           <a href="files/poster.pdf" target="_blank" rel="noopener noreferrer">
             View promotional poster <span>↗</span>
           </a>
-
           <a href="media/carRotation.mp4" target="_blank" rel="noopener noreferrer">
-            Watch car rotation <span>↗</span>
+            Watch 360-degree car rotation <span>↗</span>
           </a>
-
-          <a href="files/designJustification.pdf" target="_blank" rel="noopener noreferrer">
-            View design justification <span>↗</span>
+          <a href="media/advertisementVideo.mp4" target="_blank" rel="noopener noreferrer">
+            Watch campaign advertisement <span>↗</span>
           </a>
-
           <a href="files/storyboard.pdf" target="_blank" rel="noopener noreferrer">
             View storyboard <span>↗</span>
           </a>
-
-          <a href="media/advertisementVideo.mp4" target="_blank" rel="noopener noreferrer">
-            Watch advertisement <span>↗</span>
+          <a href="files/designJustification.pdf" target="_blank" rel="noopener noreferrer">
+            View design justification <span>↗</span>
           </a>
-
+          <a href="files/mindmap.pdf" target="_blank" rel="noopener noreferrer">
+            View campaign mind map <span>↗</span>
+          </a>
           <a href="files/report.pdf" target="_blank" rel="noopener noreferrer">
-            View project report <span>↗</span>
+            View Still &amp; Moving Images project report <span>↗</span>
           </a>
         </div>
       </article>
 
-      <article class="project">
+      <article class="project project-compact">
         <div class="project-info">
           <p class="project-number">03</p>
           <h3>Human Computer Interaction Project</h3>
           <p>
-            This UX/UI project explored how design decisions affect usability,
-            accessibility, and the overall user experience. For the individual
-            presentation, I critically compared two websites as examples of good and
-            poor UX, using HCI principles and research to support my evaluation.
+            For my individual presentation, I compared two websites with contrasting
+            user experiences, using HCI principles and research to explain which
+            design decisions helped or hindered usability and accessibility.
           </p>
 
           <p>
-            As part of a group report, I helped develop a structured framework based
-            on usability heuristics, accessibility, colour, and semiotics. I then
-            applied this framework to evaluate a website and produce practical
-            recommendations for improvement. The project strengthened my skills in
-            user-centred design, critical analysis, research, and communicating
-            design decisions.
+            For the group report, I helped create an evaluation framework covering
+            usability heuristics, accessibility, colour, and semiotics, then applied
+            it to a website and developed practical recommendations. Together, the
+            work emphasized evidence-based critique over personal preference.
+          </p>
+          <p class="project-tools">
+            <strong>Methods:</strong> HCI principles, usability heuristics,
+            accessibility review, colour and semiotics analysis
           </p>
         </div>
 
         <div class="project-links">
-          <!-- %3A is how a link writes ":" so these match your current file names.
-               If you rename the files to uxUiPresentation.pdf / uxUiGroupReport.pdf,
-               change "ux%3Aui" to "uxUi" in both links. -->
           <a href="files/ux%3AuiPresentation.pdf" target="_blank" rel="noopener noreferrer">
-            View UX/UI presentation <span>↗</span>
+            View individual UX/UI presentation <span>↗</span>
           </a>
 
           <a href="files/ux%3AuiGroupReport.pdf" target="_blank" rel="noopener noreferrer">
@@ -188,24 +201,22 @@
         </div>
       </article>
 
-      <article class="project">
+      <article class="project project-compact">
         <div class="project-info">
           <p class="project-number">04</p>
           <h3>The Daily Cup</h3>
           <p>
-            As part of a group, I developed The Daily Cup, a contemporary website
-            for a café brand. The project focused on creating a clear and accessible
-            user experience through structured HTML, responsive CSS, and JavaScript
-            interactivity.
+            In a team, I helped build The Daily Cup, a café website using semantic
+            HTML, responsive CSS, and JavaScript. We prioritized a clear, accessible
+            browsing experience; the finished site includes client-side contact-form
+            validation and interactive features.
           </p>
 
           <p>
-            The website includes a contact form with client-side validation and
-            interactive features designed to improve usability. This project
-            strengthened my experience of working collaboratively with version
-            control, applying UX principles, and building a complete front-end
-            website from planning through to implementation.
+            The project gave me practice applying UX principles in a complete
+            front-end build and collaborating through version control.
           </p>
+          <p class="project-tools"><strong>Tools:</strong> HTML, CSS, JavaScript, GitHub</p>
         </div>
 
         <div class="project-links">
@@ -214,7 +225,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            View project on GitHub <span>↗</span>
+            View source on GitHub <span>↗</span>
           </a>
         </div>
       </article>
@@ -259,9 +270,13 @@
         </div>
       </div>
 
-      <!-- TODO: replace "#" with your CV path, e.g. files/KadenHunter_CV.pdf -->
-      <a class="button contact-cv" href="#" download>Download my CV</a>
+      <a class="button contact-cv" href="files/Kaden%20Hunter-CV.pdf" download>Download my CV</a>
     </section>
   </main>
+
+  <footer>
+    <p>&copy; Kaden Hunter</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 </body>
 </html>

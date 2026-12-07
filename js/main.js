@@ -21,6 +21,11 @@ const sectionObserver = new IntersectionObserver(
       navLinks.forEach((link) => {
         const isCurrent = link.getAttribute("href") === `#${entry.target.id}`;
         link.classList.toggle("active", isCurrent);
+        if (isCurrent) {
+          link.setAttribute("aria-current", "location");
+        } else {
+          link.removeAttribute("aria-current");
+        }
       });
     });
   },
